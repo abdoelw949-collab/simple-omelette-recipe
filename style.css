@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  text-align: left;
+  justify-self: center;
+  background-color: #f5e9df;
+  font-family: "Outfit", sans-serif;
+  color: hsl(30, 10%, 34%);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+.hart {
+  margin: 0;
+  margin-top: 10px;
+  border: solid auto;
+  border-radius: 10px;
+  margin-bottom: 0;
+  padding: 30px;
+  background-color: white;
+}
+h1 {
+  margin: 8px auto;
+  color: hsl(24, 5%, 18%);
+}
+h3 {
+  line-height: 1.2;
+  font-family: sans-serif;
+  font-size: 20px;
+  color: hsl(332, 51%, 32%);
+  margin: 8px auto;
+}
+
+.imageF {
+  display: block;
+  width: 512px;
+  height: 265px;
+  background-color: white;
+  border: solid auto;
+  border-radius: 10px;
+  padding: 3px;
+}
+.prep {
+  margin: 5px auto;
+  background-color: hsl(330, 100%, 98%);
+  font-size: 12px;
+  border: solid auto;
+  border-radius: 3px;
+  padding: 10px;
+  list-style-position: inside;
+  padding: left 1rem;
+}
+.Ingredients,
+.listtwo {
+  padding: 5px;
+  list-style-position: inside;
+  padding: left 1rem;
+}
+
+.Instructions,
+.listthree {
+  list-style-position: inside;
+  padding: 5px;
+}
+
+ol ul li {
+  padding: 3px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+td,
+th {
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  font-size: 12px;
+}
+
+th:last-child {
+  font-weight: bold;
+  color: brown;
+}
+.final {
+  margin: 10px;
+  padding: 15px;
+  text-align: center;
+}
